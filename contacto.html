@@ -115,7 +115,7 @@
      <h2>Buzon de denuncias de Gotham</h2>
      <p>En este apartado atendemos cualquier denuncia de cualquier ciudadano, se mantiene el anonimato.</p>
 
-     <form action="/procesar_denuncia" method="post">
+     <form id="form-denuncia" novalidate>
 
       <div class="grupo-campo">
         <label for="nombre">Nombre del denunciante</label>
@@ -147,6 +147,7 @@
       </div>
 
       <button type="submit" class="boton-denuncia">Enviar</button>
+      <p id="mensaje-denuncia"></p>
      
     </form>
    </section>
@@ -202,11 +203,27 @@
 
 </main>
 
-<footer>
+<footer class="pie-pagina">
+
+ <div class="container pie-contenido">
    <h3>Redes oficiales</h3>
-   <p>Mail para encontrar a la linea directiva de Gotham:</p>
-   <p><a href="mailto:SDGWayne@gmail.com">SDGWayne@gmail.com</a></p>
-   <small>2026 Ciudad de Gotham, matenganse con cuidado</small>
+     <p>Mail para encontrar a la linea directiva de Gotham:</p>
+     <p><a href="mailto:SDGWayne@gmail.com">📩SDGWayne@gmail.com📩</a></p>
+     <a href="https://www.instagram.com/">📷Instagram📷</a>
+   <p>
+                2026 Oficina de Turismo de Gotham.
+                Todos los derechos reservados.
+            </p>
+
+            <p>
+                <small>
+                    Descargo de responsabilidad: la ciudad no se hace
+                    responsable por dirigibles sospechosos, toxinas
+                    de la risa o daños derivados de persecuciones
+                    de automóviles blindados.
+                </small>
+            </p>
+ </div>
 </footer>
 
 <script src="main.js"></script>

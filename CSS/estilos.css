@@ -523,6 +523,16 @@ footer {
     margin: 0;
 }
 
+.pie-pagina a {
+    color: #776f02;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.pie-pagina a:hover {
+    color: #966c1d;
+    text-decoration: underline;
+}
 
 /* =========================
    AJUSTES PARA PANTALLAS PEQUEÑAS
